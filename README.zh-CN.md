@@ -4,6 +4,8 @@
 
 > cyxj-hyperframes 是建立在 HeyGen HyperFrames 之上的个人视频作品库 + 可复用工具包，用于制作 Claude Code 教程视频，基于 HTML + GSAP 技术栈。
 
+> **状态：维护模式。**我的视频主管线已转向 Remotion——见 [cyxj-remotion-starter](https://github.com/chenyuxiaojin/cyxj-remotion-starter)。本仓库仍是一套完整可用的 HTML+GSAP 工具包与工程存档。
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![YouTube](https://img.shields.io/badge/YouTube-@cyxj__ai-red)](https://www.youtube.com/@cyxj_ai)
 [![HyperFrames](https://img.shields.io/badge/渲染器-HeyGen%20HyperFrames-blue)](https://hyperframes.heygen.com)
@@ -117,7 +119,7 @@ mv "../$DATE-my-first-video" "../../已发布/$DATE-my-first-video"
 
 ## 对比同类工具
 
-| | **cyxj-hyperframes** | **Remotion**（[cyxj-remotion](https://github.com/chenyuxiaojin/cyxj-remotion)） | **Motion Canvas** | **HeyGen 官方 student-kit** |
+| | **cyxj-hyperframes** | **Remotion**（[cyxj-remotion-starter](https://github.com/chenyuxiaojin/cyxj-remotion-starter)） | **Motion Canvas** | **HeyGen 官方 student-kit** |
 |---|---|---|---|---|
 | 技术语言 | HTML + GSAP | React + TypeScript | TypeScript | HTML + GSAP |
 | 上手方式 | `npx hyperframes` | `npm create video` | `npm create motion-canvas` | 同 CLI |
@@ -133,7 +135,7 @@ mv "../$DATE-my-first-video" "../../已发布/$DATE-my-first-video"
 ## 常见问题
 
 **HyperFrames vs Remotion 选哪个？**  
-HyperFrames：HTML + GSAP，上手门槛低，适合口播配动效的教程类视频。Remotion：React + TypeScript，适合数据驱动或程序化生成的视频。本仓库有姊妹仓 [`cyxj-remotion`](https://github.com/chenyuxiaojin/cyxj-remotion) 对应 Remotion 管线。
+HyperFrames：HTML + GSAP，上手门槛低，适合口播配动效的教程类视频。Remotion：React + TypeScript，适合数据驱动或程序化生成的视频。公开的 Remotion 对应仓是 [`cyxj-remotion-starter`](https://github.com/chenyuxiaojin/cyxj-remotion-starter)。
 
 **不会写代码能用吗？**  
 可以。当前无内置起步模板——用 `npx hyperframes init <slug> --example blank` 起个空白工程，然后把脚本粘给 Claude Code，让它替你写 composition 文件。

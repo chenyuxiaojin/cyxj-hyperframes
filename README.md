@@ -4,6 +4,8 @@
 
 > cyxj-hyperframes is a collection of open-source HTML+GSAP video projects and a reusable toolkit for making Claude Code tutorial videos, built on HeyGen HyperFrames.
 
+> **Status: maintenance mode.** My main video pipeline has moved to Remotion — see [cyxj-remotion-starter](https://github.com/chenyuxiaojin/cyxj-remotion-starter). This repo remains a complete, working HTML+GSAP toolkit and project archive.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![YouTube](https://img.shields.io/badge/YouTube-@cyxj__ai-red)](https://www.youtube.com/@cyxj_ai)
 [![HyperFrames](https://img.shields.io/badge/Renderer-HeyGen%20HyperFrames-blue)](https://hyperframes.heygen.com)
@@ -119,7 +121,7 @@ Official skills are managed by `npx skills add/update heygen-com/hyperframes` (n
 
 ## Compared to Alternatives
 
-| | **cyxj-hyperframes** | **Remotion** ([cyxj-remotion](https://github.com/chenyuxiaojin/cyxj-remotion)) | **Motion Canvas** | **HeyGen student-kit** |
+| | **cyxj-hyperframes** | **Remotion** ([cyxj-remotion-starter](https://github.com/chenyuxiaojin/cyxj-remotion-starter)) | **Motion Canvas** | **HeyGen student-kit** |
 |---|---|---|---|---|
 | Language | HTML + GSAP | React + TypeScript | TypeScript | HTML + GSAP |
 | Setup | `npx hyperframes` | `npm create video` | `npm create motion-canvas` | same CLI |
@@ -135,7 +137,7 @@ Official skills are managed by `npx skills add/update heygen-com/hyperframes` (n
 ## FAQ
 
 **HyperFrames vs Remotion — which should I choose?**  
-HyperFrames: HTML + GSAP, lower barrier, great for narrator-style tutorial videos. Remotion: React + TypeScript, better for data-driven or programmatically generated videos. This repo has a sister project [`cyxj-remotion`](https://github.com/chenyuxiaojin/cyxj-remotion) for the Remotion pipeline.
+HyperFrames: HTML + GSAP, lower barrier, great for narrator-style tutorial videos. Remotion: React + TypeScript, better for data-driven or programmatically generated videos. The public Remotion counterpart is [`cyxj-remotion-starter`](https://github.com/chenyuxiaojin/cyxj-remotion-starter).
 
 **I can't write code — can I still use this?**  
 Yes. There's no built-in starter template — scaffold a blank project with `npx hyperframes init <slug> --example blank`, then paste your script to Claude Code and let it author the composition files for you.
