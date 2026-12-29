@@ -6,7 +6,7 @@
 
 > **状态：维护模式。**我的视频主管线已转向 Remotion——见 [cyxj-remotion-starter](https://github.com/chenyuxiaojin/cyxj-remotion-starter)。本仓库仍是一套完整可用的 HTML+GSAP 工具包与工程存档。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-yellow.svg)](LICENSE)
 [![YouTube](https://img.shields.io/badge/YouTube-@cyxj__ai-red)](https://www.youtube.com/@cyxj_ai)
 [![HyperFrames](https://img.shields.io/badge/渲染器-HeyGen%20HyperFrames-blue)](https://hyperframes.heygen.com)
 
@@ -128,7 +128,7 @@ mv "../$DATE-my-first-video" "../../已发布/$DATE-my-first-video"
 | Skill（Claude/Codex） | 有 | 无 | 无 | 无 |
 | 中文字体支持 | 有（Noto Sans SC / 本地 woff2） | 有 | 有限 | 无指引 |
 | 输出格式 | MP4（无头 Chromium 渲染） | MP4（无头 Chromium 渲染） | MP4 | MP4 |
-| 开源协议 | MIT | MIT | MIT | 专有 |
+| 许可 | PolyForm Noncommercial | MIT | MIT | 专有 |
 
 ---
 
@@ -162,7 +162,9 @@ HyperFrames：HTML + GSAP，上手门槛低，适合口播配动效的教程类�
 
 ## License
 
-[MIT](LICENSE) © 2026 chenyuxiaojin
+[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 chenyuxiaojin。个人、学习等非商业用途随便用、随便改；商用请先联系作者。
+
+第三方内容不在此列，各自保留原许可：`docs/hyperframes-official/`（HeyGen 官方文档）、`组件库/` 和 `参考/` 里标明来源的部分。
 
 ---
 

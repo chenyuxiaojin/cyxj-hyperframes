@@ -6,7 +6,7 @@
 
 > **Status: maintenance mode.** My main video pipeline has moved to Remotion — see [cyxj-remotion-starter](https://github.com/chenyuxiaojin/cyxj-remotion-starter). This repo remains a complete, working HTML+GSAP toolkit and project archive.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-yellow.svg)](LICENSE)
 [![YouTube](https://img.shields.io/badge/YouTube-@cyxj__ai-red)](https://www.youtube.com/@cyxj_ai)
 [![HyperFrames](https://img.shields.io/badge/Renderer-HeyGen%20HyperFrames-blue)](https://hyperframes.heygen.com)
 
@@ -130,7 +130,7 @@ Official skills are managed by `npx skills add/update heygen-com/hyperframes` (n
 | Skills (Claude/Codex) | Yes | No | No | No |
 | Chinese font support | Yes (Noto Sans SC, local woff2) | Yes | Limited | No guidance |
 | Output | MP4 via headless Chromium | MP4 via headless Chromium | MP4 | MP4 |
-| License | MIT | MIT | MIT | Proprietary |
+| License | PolyForm Noncommercial | MIT | MIT | Proprietary |
 
 ---
 
@@ -152,7 +152,9 @@ Yes. Official skills install to `.agents/skills/` (OpenAI Agents format) via `np
 
 ## License
 
-[MIT](LICENSE) © 2026 chenyuxiaojin
+[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 chenyuxiaojin — free for personal, educational and other noncommercial use; commercial use requires permission.
+
+Third-party material keeps its own license: `docs/hyperframes-official/` (HeyGen docs), and anything in `组件库/` and `参考/` marked with an upstream source.
 
 ---
 
