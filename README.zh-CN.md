@@ -164,6 +164,8 @@ HyperFrames：HTML + GSAP，上手门槛低，适合口播配动效的教程类�
 
 [PolyForm Noncommercial 1.0.0](LICENSE) © 2026 chenyuxiaojin。个人、学习等非商业用途随便用、随便改；商用请先联系作者。
 
+**额外允许**：用它做你自己的视频，视频可以商用。转卖它本身，或打包进收费产品，不行。
+
 第三方内容不在此列，各自保留原许可：`docs/hyperframes-official/`（HeyGen 官方文档）、`组件库/` 和 `参考/` 里标明来源的部分。
 
 ---

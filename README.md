@@ -154,6 +154,8 @@ Yes. Official skills install to `.agents/skills/` (OpenAI Agents format) via `np
 
 [PolyForm Noncommercial 1.0.0](LICENSE) © 2026 chenyuxiaojin — free for personal, educational and other noncommercial use; commercial use requires permission.
 
+**Additional permission:** you may use it to make your own videos, and those videos may be used commercially. Reselling it, or bundling it into a paid product, is not allowed.
+
 Third-party material keeps its own license: `docs/hyperframes-official/` (HeyGen docs), and anything in `组件库/` and `参考/` marked with an upstream source.
 
 ---
